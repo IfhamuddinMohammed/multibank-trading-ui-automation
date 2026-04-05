@@ -1,0 +1,7 @@
+{
+  "pageHeading": "All Cryptocurrencies",
+  "pageSubtext": "Explore all of the assets on mb.io",
+  "expectedColumns": ["Asset", "Price", "24h Change", "High", "Low", "Last 7 days"],
+  "knownSymbols": ["USDT", "DOT", "DOGE"],
+  "subMenuItems": ["Buy", "Sell", "Convert", "Deposit", "Withdrawals"]
+}

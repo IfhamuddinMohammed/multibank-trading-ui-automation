@@ -1,0 +1,9 @@
+{
+  "sidebarItems": [
+    { "label": "Home",    "expectedUrlPath": "/" },
+    { "label": "Explore", "expectedUrlPath": "/explore" },
+    { "label": "Trade",   "expectedUrlPath": "/trade" },
+    { "label": "VIP",     "expectedUrlPath": "/vip" },
+    { "label": "Wallet",  "expectedUrlPath": "/wallet" }
+  ]
+}

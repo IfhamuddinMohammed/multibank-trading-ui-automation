@@ -1,0 +1,36 @@
+{
+  "home": {
+    "cryptoPricesHeading": "Today's Top Crypto Prices",
+    "tabs": ["Watchlist", "Hot", "Gainers", "Losers"],
+    "banners": ["Deposit Funds", "Starter"],
+    "portfolioLabel": "Portfolio Value"
+  },
+  "vip": {
+    "currentTier": "Starter",
+    "nextTiersHeading": "Next Tiers",
+    "buyMbgButton": "Buy MBG",
+    "tiers": [
+      { "name": "Plus",     "discount": "10%" },
+      { "name": "Pro",      "discount": "20%" },
+      { "name": "Prime",    "discount": "30%" },
+      { "name": "Platinum", "discount": "40%" },
+      { "name": "Pinnacle", "discount": "100%" }
+    ]
+  },
+  "wallet": {
+    "portfolioLabel": "Portfolio Value",
+    "emptyMsg": "Your portfolio is empty!"
+  },
+  "downloadApp": {
+    "smartLink": "https://mbio.go.link/6OW91",
+    "appStorePartialUrl": "apps.apple.com",
+    "googlePlayPartialUrl": "play.google.com",
+    "heading": "Download mb.io App",
+    "qrCodeAlt": "QR Code"
+  },
+  "explore": {
+    "trendingHeading": "Trending",
+    "topGainersHeading": "Top Gainers",
+    "topLosersHeading": "Top Losers"
+  }
+}

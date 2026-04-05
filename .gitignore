@@ -1,0 +1,10 @@
+node_modules/
+playwright-report/
+test-results/
+allure-results/
+allure-report/
+.env
+
+# keep the placeholder but ignore a real session file
+auth/session.json
+!auth/session.placeholder.json

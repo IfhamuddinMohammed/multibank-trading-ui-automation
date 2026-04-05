@@ -1,0 +1,30 @@
+{
+  "name": "mb-io-automation",
+  "version": "1.0.0",
+  "description": "Playwright automation framework for trade.mb.io",
+  "scripts": {
+    "setup": "npm install && npx playwright install",
+    "test": "npm run test:guest",
+"test:auth": "cross-env AUTH=true playwright test",
+"test:guest": "cross-env AUTH=false playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:safari": "playwright test --project=safari",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ci": "playwright test --reporter=dot",
+    "report": "playwright show-report",
+      "auth:save": "node auth/save-session.js",
+ "auth:save:firefox": "cross-env BROWSER=firefox node auth/save-session.js",
+    "clean": "rimraf playwright-report test-results allure-results allure-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "allure-commandline": "^2.29.0",
+    "allure-playwright": "^3.0.0",
+    "cross-env": "^10.1.0",
+    "dotenv": "^16.6.1",
+    "rimraf": "^5.0.0"
+  }
+}
