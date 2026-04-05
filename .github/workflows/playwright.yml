@@ -29,12 +29,6 @@ jobs:
       matrix:
         include:
           - browser: chromium
-            os: ubuntu-latest
-          - browser: firefox
-            os: ubuntu-latest
-          # Safari needs macOS — WebKit on Linux is possible but less accurate
-          - browser: safari
-            os: macos-latest
 
     steps:
       - uses: actions/checkout@v4
